@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-ivory: #FAF6EC;
+  --brand-ink: #2A2418;
+  --brand-accent: #A37B2E;
+}
+
+/* small helpers */
+.hero-bg {
+  background-color: var(--brand-ivory);
+}
